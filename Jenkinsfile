@@ -35,7 +35,7 @@ date'''
 
         stage('error') {
           steps {
-            sleep 30
+            sleep 13
           }
         }
 
